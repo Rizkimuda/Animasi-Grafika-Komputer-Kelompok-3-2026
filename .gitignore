@@ -1,0 +1,11 @@
+.vs/
+Debug/
+Release/
+x64/
+TugasKel.517a8784/
+*.user
+*.suo
+*.pdb
+*.obj
+*.ilk
+*.exe
